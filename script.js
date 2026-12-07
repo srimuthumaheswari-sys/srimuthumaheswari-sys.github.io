@@ -1,0 +1,9 @@
+const heading = document.querySelector(".hero h1");
+const hour = new Date().getHours();
+
+let greeting = "Hello";
+if (hour < 12) greeting = "Good morning";
+else if (hour < 18) greeting = "Good afternoon";
+else greeting = "Good evening";
+
+heading.textContent = `${greeting}, I'm Sri Muthu Maheswari T`;
